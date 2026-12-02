@@ -2,8 +2,6 @@
 
 **My first full-stack project:** a todo app built with the MERN stack (MongoDB, Express, React, Node.js), with user sign-up, login and private todo lists for each user.
 
-**Live demo:** https://todo-app-full-stack-amber.vercel.app
-
 ## Features
 
 - Sign up, log in and log out
